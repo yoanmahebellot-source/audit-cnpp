@@ -3,345 +3,105 @@
  "label": "12/12/2026 · état de départ (complété le 17/12)",
  "date": "2026-12-12",
  "kind": "full",
- "footnote": "État de départ : relevé du 12/12/2026, complété le 17/12/2026 sur les 10 questions complètes. Les réponses IA varient d'un essai à l'autre. Les cases hachurées n'ont pas été mesurées : les 34 requêtes courtes ne le sont que sur Google.",
+ "footnote": "État de départ : relevé du 12/12/2026, complété le 17/12/2026. 20 requêtes suivies, mesurées sur les 5 moteurs. Les réponses IA varient d'un essai à l'autre.",
  "rows": [
   {
    "n": 1,
    "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 2,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 3,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 4,
-   "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    0,
+    2,
+    2,
     2
    ]
   },
   {
    "n": 5,
    "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 6,
-   "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    2,
+    2,
+    2,
     2
    ]
   },
   {
    "n": 7,
    "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    0,
+    0,
+    0,
     0
-   ]
-  },
-  {
-   "n": 8,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 9,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 10,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 11,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 12,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
-  {
-   "n": 13,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
    ]
   },
   {
    "n": 14,
    "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 15,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 16,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 17,
-   "s": [
-    null,
-    null,
-    null,
-    null,
+    2,
+    2,
+    0,
+    2,
     2
    ]
   },
   {
    "n": 18,
    "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 19,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
-  {
-   "n": 20,
-   "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    2,
+    2,
+    0,
     2
    ]
   },
   {
    "n": 21,
    "s": [
-    null,
-    null,
-    null,
-    null,
+    2,
+    2,
+    1,
+    2,
     2
-   ]
-  },
-  {
-   "n": 22,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 23,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    0
    ]
   },
   {
    "n": 24,
    "s": [
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
-  {
-   "n": 25,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
-  {
-   "n": 26,
-   "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    0,
+    0,
+    0,
     0
    ]
   },
   {
    "n": 27,
    "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    0,
+    0,
+    0,
     0
-   ]
-  },
-  {
-   "n": 28,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
    ]
   },
   {
    "n": 29,
    "s": [
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
-  {
-   "n": 30,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
-  {
-   "n": 31,
-   "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    0,
+    0,
+    0,
     0
    ]
   },
   {
    "n": 32,
    "s": [
-    null,
-    null,
-    null,
-    null,
-    0
-   ]
-  },
-  {
-   "n": 33,
-   "s": [
-    null,
-    null,
-    null,
-    null,
-    2
-   ]
-  },
-  {
-   "n": 34,
-   "s": [
-    null,
-    null,
-    null,
-    null,
+    0,
+    0,
+    0,
+    0,
     0
    ]
   },
