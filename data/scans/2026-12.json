@@ -1,9 +1,9 @@
 {
  "month": "décembre 2026",
- "label": "12/12/2026 · état de départ",
- "date": "2026-12-12",
+ "label": "17/12/2026 · relevé de décembre (J+5)",
+ "date": "2026-12-17",
  "kind": "full",
- "footnote": "État de départ du 12/12/2026, avant les travaux de la mission. Les réponses IA varient d'un essai à l'autre. Les cases hachurées n'ont pas été mesurées : Google a été testé sur les 34 requêtes courtes, les autres moteurs sur 10 questions complètes seulement.",
+ "footnote": "Relevé du 17/12/2026, cinq jours après l'état de départ : peu de recul. Les réponses IA varient d'un essai à l'autre. Google a été testé sur les 34 requêtes courtes, les autres moteurs sur 10 questions complètes.",
  "rows": [
   {
    "n": 1,
@@ -32,7 +32,7 @@
     null,
     null,
     null,
-    2
+    0
    ]
   },
   {
@@ -112,7 +112,7 @@
     null,
     null,
     null,
-    2
+    0
    ]
   },
   {
@@ -142,7 +142,7 @@
     null,
     null,
     null,
-    2
+    0
    ]
   },
   {
@@ -192,7 +192,7 @@
     null,
     null,
     null,
-    0
+    2
    ]
   },
   {
@@ -212,7 +212,7 @@
     null,
     null,
     null,
-    2
+    0
    ]
   },
   {
@@ -302,7 +302,7 @@
     null,
     null,
     null,
-    0
+    2
    ]
   },
   {
@@ -348,8 +348,8 @@
   {
    "n": 35,
    "s": [
-    2,
     0,
+    2,
     0,
     2,
     null
@@ -358,9 +358,9 @@
   {
    "n": 36,
    "s": [
-    null,
     2,
-    1,
+    2,
+    0,
     2,
     null
    ]
@@ -368,9 +368,9 @@
   {
    "n": 37,
    "s": [
-    null,
     2,
     2,
+    1,
     2,
     null
    ]
@@ -378,9 +378,9 @@
   {
    "n": 38,
    "s": [
-    null,
-    2,
     1,
+    2,
+    2,
     2,
     null
    ]
@@ -390,7 +390,7 @@
    "s": [
     0,
     0,
-    0,
+    2,
     0,
     null
    ]
@@ -398,9 +398,9 @@
   {
    "n": 40,
    "s": [
-    null,
+    0,
     2,
-    1,
+    2,
     2,
     null
    ]
@@ -408,17 +408,7 @@
   {
    "n": 41,
    "s": [
-    2,
-    2,
-    2,
-    2,
-    null
-   ]
-  },
-  {
-   "n": 42,
-   "s": [
-    null,
+    1,
     2,
     1,
     2,
@@ -426,11 +416,21 @@
    ]
   },
   {
+   "n": 42,
+   "s": [
+    2,
+    2,
+    2,
+    2,
+    null
+   ]
+  },
+  {
    "n": 43,
    "s": [
-    null,
-    null,
-    null,
+    0,
+    0,
+    0,
     2,
     null
    ]
@@ -438,9 +438,9 @@
   {
    "n": 44,
    "s": [
-    null,
-    null,
-    null,
+    0,
+    0,
+    0,
     0,
     null
    ]
